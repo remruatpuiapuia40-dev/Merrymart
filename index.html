@@ -1,112 +1,91 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>MerryMart - Best Christmas Shop</title>
+<title>MERRY MART | Luxury Christmas Boutique</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
-*{font-family:'Poppins',sans-serif;box-sizing:border-box}
-body{margin:0;background:#fff8f0;padding-bottom:90px}
-.top{background:#ff3b3b;color:white;text-align:center;padding:8px;font-size:13px}
-.hero{background:linear-gradient(135deg,#b71c1c,#e53935,#ff7043);color:white;text-align:center;padding:45px 20px 60px;border-radius:0 0 35px 35px}
-.hero h1{font-size:48px;margin:0;line-height:1}
-.hero p{font-size:16px;opacity:.95}
-.hero-btn{background:white;color:#c62828;border:none;padding:14px 28px;border-radius:30px;font-weight:800;font-size:15px;cursor:pointer}
-.badge{display:inline-block;background:#ffd600;color:#333;padding:6px 12px;border-radius:20px;font-weight:700;margin:5px 3px;font-size:12px}
-.section{padding:22px 14px;max-width:1000px;margin:auto}
-.section h2{text-align:center;font-size:26px;margin:5px}
-.section p{text-align:center;color:#777;font-size:14px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
-.card{background:white;border-radius:20px;overflow:hidden;text-align:center;box-shadow:0 8px 20px rgba(0,0,0,.08);padding-bottom:14px}
-.card-img{height:140px;display:flex;align-items:center;justify-content:center;font-size:70px}
-.c1{background:linear-gradient(135deg,#a5d6a7,#e8f5e9)}
-.c2{background:linear-gradient(135deg,#ffcc80,#fff3e0)}
-.c3{background:linear-gradient(135deg,#fff59d,#fffde7)}
-.c4{background:linear-gradient(135deg,#ef9a9a,#ffebee)}
-.c5{background:linear-gradient(135deg,#ffe082,#fff8e1)}
-.c6{background:linear-gradient(135deg,#ffab91,#fbe9e7)}
-.card h3{margin:10px 0 2px;font-size:16px}
-.card small{color:#999;font-size:12px}
-.price{color:#e53935;font-weight:800;font-size:21px;margin:4px}
-.old{color:#aaa;text-decoration:line-through;font-size:13px;font-weight:400}
-.buy{background:linear-gradient(90deg,#2e7d32,#43a047);color:white;border:none;padding:10px 20px;border-radius:25px;font-weight:700;cursor:pointer;width:85%}
-.offer{background:linear-gradient(90deg,#ff6f00,#ffab00);color:white;text-align:center;padding:20px;border-radius:20px;margin:10px 14px}
-.offer h2{margin:0;font-size:24px}
-.offer button{background:white;color:#ff6f00;border:none;padding:12px 22px;border-radius:25px;font-weight:800;cursor:pointer;margin-top:8px}
+*{font-family:'Inter',sans-serif;box-sizing:border-box}
+body{margin:0;background:#0f0f0f;color:#fff;padding-bottom:95px}
+.top{background:linear-gradient(90deg,#d4af37,#f5d76e,#d4af37);color:#000;text-align:center;padding:9px;font-size:12px;letter-spacing:1px;font-weight:800}
+.hero{background:radial-gradient(circle at 50% 0%, #2a1a00, #0f0f0f 70%);text-align:center;padding:50px 20px 45px}
+.hero small{color:#d4af37;letter-spacing:4px;font-size:11px;font-weight:700}
+.hero h1{font-family:'Playfair Display',serif;font-size:58px;margin:8px 0;line-height:.95;background:linear-gradient(90deg,#fff,#d4af37,#fff);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#aaa;font-size:15px;max-width:400px;margin:14px auto}
+.hero-btn{background:linear-gradient(90deg,#d4af37,#f5d76e);color:#000;border:none;padding:15px 32px;border-radius:50px;font-weight:800;font-size:14px;cursor:pointer}
+.stats{display:flex;justify-content:center;gap:22px;margin-top:28px}
+.stats b{font-size:21px;color:#d4af37;display:block}
+.stats span{font-size:10px;color:#888;letter-spacing:1px}
+.section{padding:26px 15px;max-width:1050px;margin:auto}
+.section h2{font-family:'Playfair Display',serif;text-align:center;font-size:30px;margin:5px}
+.section h2 span{color:#d4af37}
+.section p{text-align:center;color:#888;font-size:13px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:20px}
+.card{background:#1a1a1a;border:1px solid #2a2a2a;border-radius:22px;overflow:hidden;text-align:center;padding-bottom:15px}
+.card img{width:100%;height:180px;object-fit:cover;display:block;background:#222}
+.card .tag{display:inline-block;background:#d4af37;color:#000;font-size:10px;font-weight:800;padding:4px 10px;border-radius:20px;margin-top:12px}
+.card h3{margin:9px 0 2px;font-size:16px;font-family:'Playfair Display',serif}
+.card small{color:#888;font-size:12px}
+.price{color:#d4af37;font-weight:800;font-size:21px;margin:5px}
+.old{color:#666;text-decoration:line-through;font-size:13px}
+.buy{background:transparent;color:#d4af37;border:1.5px solid #d4af37;padding:11px 20px;border-radius:30px;font-weight:700;cursor:pointer;width:85%}
+.offer{background:linear-gradient(135deg,#1a1a1a,#2a1a00);border:1px solid #d4af37;text-align:center;padding:26px 16px;border-radius:22px;margin:10px 15px}
+.offer h2{font-family:'Playfair Display',serif;font-size:26px;margin:0}
+.offer button{background:linear-gradient(90deg,#d4af37,#f5d76e);color:#000;border:none;padding:13px 26px;border-radius:30px;font-weight:800;cursor:pointer;margin-top:10px}
 .review{display:flex;gap:12px;overflow-x:auto;padding:10px}
-.rev{min-width:220px;background:white;padding:14px;border-radius:16px;box-shadow:0 4px 12px rgba(0,0,0,.06)}
-.rev b{color:#ff9800}
-.footer{background:#1a1a1a;color:#ccc;text-align:center;padding:28px 15px;margin-top:10px}
-#chatBtn{position:fixed;bottom:18px;right:16px;left:16px;background:linear-gradient(90deg,#c62828,#ff5252);color:white;border:none;padding:15px;border-radius:50px;font-size:16px;font-weight:700;cursor:pointer;box-shadow:0 8px 25px rgba(198,40,40,.5);z-index:99}
-#chatBox{display:none;position:fixed;bottom:85px;right:16px;left:16px;background:white;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.25);overflow:hidden;z-index:100}
-#chatHead{background:linear-gradient(90deg,#c62828,#ff5252);color:white;padding:13px;text-align:center;font-weight:700}
-#msgs{height:250px;overflow-y:auto;padding:12px;background:#fffaf5}
-.msg{margin:6px;padding:9px 12px;border-radius:14px;max-width:85%;font-size:14px}
-.user{background:#e3f2fd;margin-left:auto;text-align:right}
-.bot{background:#f1f1f1}
-#inputRow{display:flex;padding:10px;gap:6px}
-#inputRow input{flex:1;padding:10px;border:1px solid #ddd;border-radius:20px;outline:none}
-#inputRow button{background:#c62828;color:white;border:none;padding:10px 16px;border-radius:20px;font-weight:700}
+.rev{min-width:240px;background:#1a1a1a;padding:15px;border-radius:16px;border:1px solid #222}
+.rev b{color:#d4af37}
+.rev p{color:#ccc;text-align:left;font-size:13px}
+.footer{background:#000;text-align:center;padding:30px 15px;border-top:1px solid #222}
+.footer h3{font-family:'Playfair Display',serif;font-size:26px;margin:0;color:#d4af37}
+#chatBtn{position:fixed;bottom:16px;right:14px;left:14px;background:linear-gradient(90deg,#d4af37,#f5d76e);color:#000;border:none;padding:15px;border-radius:50px;font-size:15px;font-weight:800;cursor:pointer;z-index:99}
+#chatBox{display:none;position:fixed;bottom:82px;right:14px;left:14px;background:#1a1a1a;border:1px solid #d4af37;border-radius:20px;overflow:hidden;z-index:100}
+#chatHead{background:linear-gradient(90deg,#d4af37,#f5d76e);color:#000;padding:13px;text-align:center;font-weight:800}
+#msgs{height:250px;overflow-y:auto;padding:12px;background:#111}
+.msg{margin:6px;padding:10px 12px;border-radius:14px;max-width:85%;font-size:14px}
+.user{background:#d4af37;color:#000;margin-left:auto;text-align:right}
+.bot{background:#222}
+#inputRow{display:flex;padding:10px;gap:6px;background:#1a1a1a}
+#inputRow input{flex:1;padding:11px;border:1px solid #333;border-radius:25px;background:#111;color:#fff;outline:none}
+#inputRow button{background:#d4af37;color:#000;border:none;padding:11px 16px;border-radius:25px;font-weight:800}
 </style>
 </head>
 <body>
-
-<div class="top">FREE DELIVERY IN USA | CODE MERRY25 FOR 25% OFF</div>
-
+<div class="top">FREE PREMIUM DELIVERY IN USA | CODE: LUXE25</div>
 <div class="hero">
-<h1>🎄<br>MerryMart</h1>
-<p>The Most Beautiful Christmas Shop in USA</p>
-<div><span class="badge">⭐ 4.9 Rating</span><span class="badge">🚚 Free Delivery</span><span class="badge">🎁 Buy 2 Get 1 Free</span></div>
-<br><br>
-<button class="hero-btn" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">SHOP NOW - 25% OFF</button>
+<small>EST. 2026 • NEW YORK</small>
+<h1>MERRY<br>MART</h1>
+<p>Luxury Christmas Boutique — Curated Gifts, Premium Trees & Exclusive Holiday Collection.</p><br>
+<button class="hero-btn" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">EXPLORE COLLECTION →</button>
+<div class="stats"><div><b>10K+</b><span>HAPPY CLIENTS</span></div><div><b>4.9 ★</b><span>AVG RATING</span></div><div><b>24H</b><span>FAST DELIVERY</span></div></div>
 </div>
 
 <div class="section" id="shop">
-<h2>🎁 Best Sellers This Christmas</h2>
-<p>Most Loved Products - Loved by 10,000+ Customers in USA</p>
+<h2>The <span>Signature</span> Collection</h2>
+<p>Real Photos • Limited Edition • Premium Quality</p>
 <div class="grid">
-<div class="card"><div class="card-img c1">🎄</div><h3>Premium Christmas Tree</h3><small>6ft - With Lights</small><div class="price">$25 <span class="old">$40</span></div><button class="buy" onclick="buy('Premium Christmas Tree')">Buy Now</button></div>
-<div class="card"><div class="card-img c2">🎁</div><h3>Luxury Gift Box</h3><small>Perfect Gift</small><div class="price">$10 <span class="old">$18</span></div><button class="buy" onclick="buy('Luxury Gift Box')">Buy Now</button></div>
-<div class="card"><div class="card-img c3">💡</div><h3>Magic Christmas Lights</h3><small>100 LED - Color</small><div class="price">$15 <span class="old">$25</span></div><button class="buy" onclick="buy('Magic Christmas Lights')">Buy Now</button></div>
-<div class="card"><div class="card-img c4">🎅</div><h3>Santa Costume</h3><small>Adult - Full Set</small><div class="price">$30 <span class="old">$50</span></div><button class="buy" onclick="buy('Santa Costume')">Buy Now</button></div>
-<div class="card"><div class="card-img c5">⭐</div><h3>Golden Star Topper</h3><small>For Tree Top</small><div class="price">$8 <span class="old">$12</span></div><button class="buy" onclick="buy('Golden Star Topper')">Buy Now</button></div>
-<div class="card"><div class="card-img c6">🕯️</div><h3>Candle Gift Set</h3><small>6 Pieces - Scented</small><div class="price">$12 <span class="old">$20</span></div><button class="buy" onclick="buy('Candle Gift Set')">Buy Now</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=600&q=80" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1544277519-b0d67d1d4e6d?w=600&q=80'"><span class="tag">BEST SELLER</span><h3>Royal Christmas Tree</h3><small>7ft • Premium Pine</small><div class="price">$129 <span class="old">$199</span></div><button class="buy" onclick="buy('Royal Christmas Tree')">ADD TO CART</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=600&q=80" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1512474932049-78ac1c26b6a2?w=600&q=80'"><span class="tag">LUXURY</span><h3>Gold Edition Gift Box</h3><small>Hand Wrapped • Premium</small><div class="price">$49 <span class="old">$79</span></div><button class="buy" onclick="buy('Gold Edition Gift Box')">ADD TO CART</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1576076567699-3bd4f1c15e1a?w=600&q=80" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=600&q=80'"><span class="tag">NEW</span><h3>Designer Light Set</h3><small>200 LED • Warm Gold</small><div class="price">$59 <span class="old">$89</span></div><button class="buy" onclick="buy('Designer Light Set')">ADD TO CART</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1482517967863-00e15c9b44be?w=600&q=80" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1543589077-47d81606c1bf?w=600&q=80'"><span class="tag">LIMITED</span><h3>Santa Couture Set</h3><small>Premium Velvet • Full Set</small><div class="price">$99 <span class="old">$149</span></div><button class="buy" onclick="buy('Santa Couture Set')">ADD TO CART</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1513297881339-d6e0e0a2a4a2?w=600&q=80" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1734421/pexels-photo-1734421.jpeg?auto=compress&cs=tinysrgb&w=600'"><span class="tag">EXCLUSIVE</span><h3>24K Gold Star</h3><small>Handcrafted Topper</small><div class="price">$39 <span class="old">$59</span></div><button class="buy" onclick="buy('24K Gold Star')">ADD TO CART</button></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1603006905003-be475563bc59?w=600&q=80" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=600&q=80'"><span class="tag">PREMIUM</span><h3>Signature Candle Set</h3><small>6 Pcs • French Scent</small><div class="price">$45 <span class="old">$65</span></div><button class="buy" onclick="buy('Signature Candle Set')">ADD TO CART</button></div>
 </div>
 </div>
 
-<div class="offer">
-<h2>🎉 CHRISTMAS MEGA OFFER 🎉</h2>
-<p>Buy 2 Get 1 FREE + Extra 25% OFF - Code: MERRY25</p>
-<button onclick="toggleChat()">CLAIM OFFER WITH AI</button>
-</div>
+<div class="offer"><h2>Private <span style="color:#d4af37">Christmas Sale</span></h2><p>Members Get Extra 25% OFF + Free Gift Wrapping<br>Use Code: <b style="color:#d4af37">LUXE25</b></p><button onclick="toggleChat()">CLAIM WITH AI CONCIERGE →</button></div>
 
-<div class="section">
-<h2>⭐ What USA Customers Say</h2>
-<div class="review">
-<div class="rev"><b>⭐⭐⭐⭐⭐</b><p>"Best Christmas Shop! Delivery in 2 days. Tree is so beautiful!"</p><small>- Sarah, New York</small></div>
-<div class="rev"><b>⭐⭐⭐⭐⭐</b><p>"AI Chat helped me choose gift. Amazing service!"</p><small>- John, California</small></div>
-<div class="rev"><b>⭐⭐⭐⭐⭐</b><p>"Bought 5 gifts. All perfect. Highly recommend!"</p><small>- Emily, Texas</small></div>
-</div>
-</div>
+<div class="section"><h2>What Our <span>Clients</span> Say</h2><div class="review"><div class="rev"><b>★★★★★</b><p>"Absolutely stunning quality. This is luxury. My tree looks like in a magazine."</p><small>- Alexandra, New York</small></div><div class="rev"><b>★★★★★</b><p>"AI Concierge helped me pick perfect gift in 2 minutes. Premium service!"</p><small>- James, California</small></div><div class="rev"><b>★★★★★</b><p>"Packaging, delivery, everything premium. Worth every dollar."</p><small>- Sophia, Texas</small></div></div></div>
 
-<div class="footer">
-<h3 style="color:white;margin:0">🎄 MerryMart 🎄</h3>
-<p>Free Delivery in USA | Open 9 AM - 9 PM | support@merrymart.com</p>
-<p>© 2026 MerryMart - Made With Love</p>
-</div>
+<div class="footer"><h3>MERRY MART</h3><p style="color:#888;font-size:13px">Luxury Christmas Boutique | New York • Los Angeles • Chicago<br>concierge@merrymart.com | Open 9 AM - 9 PM</p><p style="font-size:11px;color:#555">© 2026 MERRY MART</p></div>
 
-<button id="chatBtn" onclick="toggleChat()">🤖 AI Helper - Ask Me!</button>
-<div id="chatBox">
-<div id="chatHead">🎄 MerryMart AI - Online!</div>
-<div id="msgs"><div class="msg bot">Hi! Merry Christmas! I am your AI Helper! Ask me Price, Delivery, Discount, Best Gift!</div></div>
-<div id="inputRow"><input id="inp" placeholder="Type... Price? Delivery?" onkeypress="if(event.key==='Enter')send()"><button onclick="send()">Send</button></div>
-</div>
-
+<button id="chatBtn" onclick="toggleChat()">✦ AI CONCIERGE - ASK ME</button>
+<div id="chatBox"><div id="chatHead">✦ MERRY MART AI CONCIERGE - Online</div><div id="msgs"><div class="msg bot">Welcome to Merry Mart! I am your Private AI Concierge. Ask Price, Delivery, Best Gift, Discount.</div></div><div id="inputRow"><input id="inp" placeholder="Ask your Concierge..." onkeypress="if(event.key==='Enter')send()"><button onclick="send()">Send</button></div></div>
 <script>
 function toggleChat(){let b=document.getElementById('chatBox');b.style.display=b.style.display==='block'?'none':'block'}
-function buy(item){alert(item+' - Added! Thank you!');toggleChat();addBot('You want '+item+'? Excellent Choice! Delivery is FREE! Use Code MERRY25 for 25% OFF! Want to order?')}
+function buy(item){alert(item+' - Added to Luxury Cart');toggleChat();addBot('Excellent Taste! '+item+' is Premium Choice. Delivery FREE. Use Code LUXE25 for 25% OFF!')}
 function addBot(t){let d=document.createElement('div');d.className='msg bot';d.innerText=t;document.getElementById('msgs').appendChild(d);document.getElementById('msgs').scrollTop=9999}
-function send(){let v=document.getElementById('inp').value;if(!v)return;let m=document.createElement('div');m.className='msg user';m.innerText=v;document.getElementById('msgs').appendChild(m);document.getElementById('inp').value='';let low=v.toLowerCase();setTimeout(()=>{if(low.includes('price')||low.includes('cost')||low.includes('how much'))addBot('Our Prices: Tree $25 (was $40), Gift $10, Lights $15, Santa $30, Star $8, Candle $12 - All 25% OFF with MERRY25!');else if(low.includes('deliver'))addBot('Yes! FREE Delivery in USA! Delivery in 2 Days!');else if(low.includes('discount')||low.includes('offer')||low.includes('code'))addBot('YES! Buy 2 Get 1 FREE + 25% OFF! Use Code: MERRY25');else if(low.includes('best')||low.includes('gift')||low.includes('recommend'))addBot('Best Gift? Luxury Gift Box $10 is Best Seller! For Kids - Santa Costume $30! For Home - Christmas Tree $25!');else if(low.includes('open')||low.includes('time'))addBot('We are Open 9 AM - 9 PM Everyday!');else if(low.includes('hi')||low.includes('hello'))addBot('Hello! Merry Christmas! How can I help you today?');else addBot('Merry Christmas! We have Tree $25, Gift $10, Lights $15! Type PRICE for full list or DISCOUNT for offer!')},500)}
+function send(){let v=document.getElementById('inp').value;if(!v)return;let m=document.createElement('div');m.className='msg user';m.innerText=v;document.getElementById('msgs').appendChild(m);document.getElementById('inp').value='';let low=v.toLowerCase();setTimeout(()=>{if(low.includes('price')||low.includes('cost'))addBot('Luxury Prices: Tree $129, Gift $49, Lights $59, Santa $99, Star $39, Candle $45 - 25% OFF with LUXE25');else if(low.includes('deliver'))addBot('Yes! FREE White Glove Delivery in USA! 24 Hours!');else if(low.includes('discount')||low.includes('offer')||low.includes('code'))addBot('YES! 25% OFF + Free Wrapping! Code: LUXE25');else if(low.includes('best')||low.includes('gift'))addBot('Best Gift? Gold Gift Box $49 is Signature. For Home? Royal Tree $129!');else addBot('Welcome! We have Tree $129, Gift $49, Lights $59. Type PRICE or DISCOUNT!')},500)}
 </script>
 </body>
 </html>
